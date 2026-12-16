@@ -1,4 +1,4 @@
-# Café Origen · Analítica v0.1
+# Café Origen · Analítica v1.0
 
 Motor de analítica de ventas para **Café Origen**, una tienda de café de origen colombiano. Lee el historial de ventas y genera, por consola, un reporte de negocio que la gerente puede ejecutar sin abrir el código.
 
@@ -46,11 +46,12 @@ Otros scripts:
 cafe-origen-analitica/
 ├── src/
 │   ├── datos.js                Muestra de 12 ventas, tal como se exportó
-│   ├── analitica.js            Funciones puras de cálculo
+│   ├── analitica.js            Funciones puras de cálculo y optimización
 │   ├── explorar.js             Exploración de los datos
 │   ├── pruebas.js              Pruebas de las funciones con ciclos
 │   ├── verificar.js            Comparación ciclo vs. método
-│   ├── reporte.js              Reporte de negocio por consola
+│   ├── reporte.js              Reporte v1.0 de negocio por consola
+│   ├── reporte-v01.js          Línea base del reporte v0.1
 │   └── reproducir-errores.js   Reproducción y corrección de errores
 ├── bitacora.md                 Análisis, decisiones, trazas y depuración
 └── README.md
@@ -68,4 +69,5 @@ El detalle de cada decisión está en [`bitacora.md`](bitacora.md).
 
 ## Versiones
 
-- **v0.1**: primer reporte de negocio; corrige la ciudad duplicada y el ticket promedio `NaN`.
+- **v0.1**: primer reporte de negocio; corrige la ciudad duplicada y el ticket promedio `NaN`. Se conserva en `reporte-v01.js` como línea base de comparación.
+- **v1.0**: reporte integrado con algoritmos optimizados, clientes recurrentes, producto estrella por ciudad, combo de regalo, cliente para cupón y mejor semana. Es la versión que ejecuta `node src/reporte.js`.
